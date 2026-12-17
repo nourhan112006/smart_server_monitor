@@ -1,7 +1,7 @@
 # smart_server_monitor
 
 # Smart Server Power Monitor | CSC4104 Numerical Methods
-Assiut University — Faculty of Science — Mathematics Department
+Badr Assiut University — Faculty of AI&DM 
 
 A reproducible demonstration from raw server-power readings to quality checks, gap recovery, trend, threshold, rate of change, accumulated energy and a conditional forecast. Numerical algorithms are implemented manually in Python; Matplotlib is used for plotting.
 
